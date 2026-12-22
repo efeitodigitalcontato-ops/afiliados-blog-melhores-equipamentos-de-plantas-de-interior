@@ -1,64 +1,33 @@
 {
   "categories": [
     {
-      "name": "Máquinas de Ruído Branco",
-      "slug": "maquinas-de-ruido-branco",
-      "description": "Guias completos, análises e comparações das melhores máquinas de ruído branco para melhorar a qualidade do sono e foco.",
+      "name": "Guias e Comparativos de Máquinas de Ruído Branco e Cancelamento de Som",
+      "slug": "guias-maquinas-de-ruido-branco-e-cancelamento-de-som",
+      "description": "Análises, comparativos e guias de compra completos sobre Máquinas de Ruído Branco e Cancelamento de Som.",
       "subcategories": [
         {
-          "name": "Para Bebês e Crianças",
-          "slug": "para-bebes-e-criancas",
-          "description": "Dispositivos de ruído branco seguros e relaxantes projetados especificamente para o sono infantil.",
-          "articles": []
-        },
-        {
-          "name": "Para Adultos e Escritório",
-          "slug": "para-adultos-e-escritorio",
-          "description": "Equipamentos de mascaramento sonoro para aumento de produtividade e sono profundo em adultos.",
-          "articles": []
-        }
-      ]
-    },
-    {
-      "name": "Dispositivos de Cancelamento de Ruído",
-      "slug": "dispositivos-de-cancelamento-de-ruido",
-      "description": "Tecnologias avançadas de isolamento acústico e cancelamento ativo de ruído (ANC) para ambientes barulhentos.",
-      "subcategories": [
-        {
-          "name": "Fones e Headsets ANC",
-          "slug": "fones-e-headsets-anc",
-          "description": "Análises dos melhores fones de ouvido com cancelamento ativo de ruído do mercado.",
-          "articles": []
-        },
-        {
-          "name": "Protetores Auriculares Inteligentes",
-          "slug": "protetores-auriculares-inteligentes",
-          "description": "Soluções ergonômicas e tampões de ouvido de alta fidelidade para bloqueio de som.",
-          "articles": []
-        }
-      ]
-    },
-    {
-      "name": "Acústica e Isolamento de Ambientes",
-      "slug": "acustica-e-isolamento-de-ambientes",
-      "description": "Técnicas, materiais e equipamentos para isolar acusticamente quartos, estúdios e escritórios em casa.",
-      "subcategories": [
-        {
-          "name": "Painéis e Espumas Acústicas",
-          "slug": "paineis-e-espumas-acusticas",
-          "description": "Guia de tratamento acústico para absorção de eco e redução de barulhos externos.",
-          "articles": []
-        },
-        {
-          "name": "Acessórios e Vedações",
-          "slug": "acessorios-e-vedacoes",
-          "description": "Veda-portas, cortinas antirruído e elementos para blindagem sonora residencial.",
+          "name": "Melhores Opções de Máquinas de Ruído Branco e Cancelamento de Som",
+          "slug": "melhores-maquinas-de-ruido-branco-e-cancelamento-de-som",
+          "description": "Seleção dos modelos e recomendações de destaque em Máquinas de Ruído Branco e Cancelamento de Som.",
           "articles": [
             {
               "title": "Os Melhores Equipamentos para Plantas de Interior em 2026: Guia Completo e Reviews",
               "slug": "guia-completo"
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "Dicas e Avaliações de Máquinas de Ruído Branco e Cancelamento de Som",
+      "slug": "dicas-maquinas-de-ruido-branco-e-cancelamento-de-som",
+      "description": "Dicas práticas, cuidados e avaliações detalhadas sobre Máquinas de Ruído Branco e Cancelamento de Som.",
+      "subcategories": [
+        {
+          "name": "Reviews e Cuidados em Máquinas de Ruído Branco e Cancelamento de Som",
+          "slug": "reviews-maquinas-de-ruido-branco-e-cancelamento-de-som",
+          "description": "Perguntas frequentes, manutenção e avaliações sobre Máquinas de Ruído Branco e Cancelamento de Som.",
+          "articles": []
         }
       ]
     }
